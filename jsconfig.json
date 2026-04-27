@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["middleware.js", "middleware.ts" ],
+  "exclude": ["node_modules"]
+}

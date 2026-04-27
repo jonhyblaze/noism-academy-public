@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "./fonts.css";
+@import "./animations.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  main {
+    @apply md:grow overflow-x-hidden;
+  }
+
+  .light {
+    @apply font-light;
+  }
+
+  .regular {
+    @apply font-regular;
+  }
+
+  .medium {
+    @apply font-medium;
+  }
+
+  .bold {
+    @apply font-bold;
+  }
+
+  .extended {
+    @apply font-extended;
+  }
+
+  .medium_extended {
+    @apply font-medium-extended;
+  }
+
+  .h1 {
+    @apply font-extended leading-tight text-[36px] se:text-[40px] xs:text-[44px] lg:text-[80px];
+  }
+
+  .h2 {
+    @apply font-extended leading-tight text-[28px] se:text-[32px] lg:text-[64px];
+  }
+
+  .h3 {
+    @apply font-extended leading-tight text-[26px] lg:text-[40px];
+  }
+
+  .h4 {
+    @apply font-extended leading-tight text-[24px]  lg:text-[32px];
+  }
+
+  .h5 {
+    @apply leading-8 font-extended tracking-[0.9px] text-[22px] lg:text-[24px];
+  }
+
+  .h6 {
+    @apply font-medium-extended leading-loose tracking-[0.9px] text-[18px] lg:text-[20px];
+  }
+
+  .italic-title {
+    @apply font-italic leading-tight  text-[#c1fd81] text-[64px] lg:text-[80px];
+  }
+
+  .text-button {
+    @apply font-extended uppercase leading-normal tracking-[0.9px] text-[16px] lg:text-[18px];
+  }
+
+  .menu-item {
+    @apply font-extended uppercase leading-normal tracking-[0.7px] text-[14px];
+  }
+
+  .body-l {
+    @apply  font-light leading-normal text-[18px];
+  }
+
+  .body-m {
+    @apply  font-light leading-normal text-[16px];
+  }
+
+  .body-s {
+    @apply  font-light leading-tight text-[14px];
+  }
+
+  .subtitle {
+    @apply font-light leading-normal text-[18px] lg:text-[24px] lg:leading-relaxed;
+  }
+
+  .ui-button-outline-white {
+    @apply border-white border-[2px] hover:text-white;
+  }
+
+  .ui-button-outline-black {
+    @apply text-black border-black border-[2px] hover:bg-black hover:text-white;
+  }
+
+  .ui-button-solid-white {
+    @apply bg-white text-black  hover:bg-wild-sand-200;
+  }
+
+  .ui-button-solid-black {
+    @apply bg-black text-white  hover:bg-wild-sand-800;
+  }
+
+  .ui-button-disabled-outline-black {
+    @apply border-black/40 border-[2px] text-black/40 hover:cursor-not-allowed;
+  }
+
+  .ui-button-disabled-solid-black {
+    @apply bg-black text-white hover:cursor-not-allowed;
+  }
+}
+
+@layer utilities {
+  .kill-focus {
+    @apply focus:border-none focus:outline-none focus:ring-0 active:ring-0 active:outline-none active:border-none;
+  }
+
+  @media (max-width: 767px) and (orientation: landscape) {
+    .opaque-landscape-to-md {
+      @apply opacity-0;
+    }
+  }
+}

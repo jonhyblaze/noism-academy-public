@@ -1,0 +1,48 @@
+@font-face {
+	font-family: 'Akzidenz-Grotesk Light';
+	src: url('/fonts/AkzidenzGroteskPro-Light.woff2') format('woff2');
+	font-weight: 300;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Akzidenz-Grotesk Regular';
+	src: url('/fonts/AkzidenzGroteskPro-Regular.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Akzidenz-Grotesk Medium';
+	src: url('/fonts/AkzidenzGroteskPro-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Akzidenz-Grotesk Extended';
+	src: url('/fonts/AkzidenzGroteskPro-Ext.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Akzidenz-Grotesk Medium Extended';
+	src: url('/fonts/AkzidenzGroteskPro-Ext-Medium.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Akzidenz-Grotesk Bold';
+	src: url('/fonts/AkzidenzGroteskPro-Bold.woff2') format('woff2');
+	font-weight: bold;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'RusticRoadway-Italic';
+	src: url('/fonts/RusticRoadway-Italic.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+}

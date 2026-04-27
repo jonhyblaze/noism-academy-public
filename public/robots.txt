@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Block private app areas
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /checkout
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /api/
+
+Sitemap: https://noism-academy.com/sitemap.xml
